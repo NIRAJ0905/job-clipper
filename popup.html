@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Job Clipper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header>
+      <div><p class="eyebrow">YOUR CAREER ORGANIZER</p><h1>Job Clipper</h1></div>
+      <span class="logo">JC</span>
+    </header>
+    <p class="muted">Save the job you're viewing, or enter its details manually.</p>
+    <button id="detect" class="secondary full">Detect details from this page</button>
+    <form id="jobForm">
+      <label>Job title<input id="title" required placeholder="e.g. Data Analyst Intern"></label>
+      <label>Company<input id="company" required placeholder="e.g. Nova Labs"></label>
+      <label>Job link<input id="url" type="url" placeholder="https://..."></label>
+      <label>Deadline<input id="deadline" type="date"></label>
+      <label>Notes<textarea id="notes" rows="2" placeholder="Recruiter name, skills, reminders..."></textarea></label>
+      <button class="primary full" type="submit">Save job to board</button>
+    </form>
+    <div class="bottom">
+      <span id="status" role="status">Saved jobs stay on this device.</span>
+      <button id="openBoard" class="text-button">Open application board →</button>
+    </div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

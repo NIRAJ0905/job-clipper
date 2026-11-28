@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Job Clipper Board</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><p class="eyebrow">APPLICATION TRACKER</p><h1>Job Clipper</h1><p class="subtitle">One place for every opportunity.</p></div>
+    <div class="actions"><button id="export" class="outline">Export CSV</button><button id="addToggle" class="primary">+ Add job</button></div>
+  </header>
+  <section id="addPanel" class="add-panel hidden">
+    <h2>Add a job manually</h2>
+    <form id="manualForm" class="form-grid">
+      <input id="mTitle" placeholder="Job title *" required>
+      <input id="mCompany" placeholder="Company *" required>
+      <input id="mUrl" placeholder="Job URL">
+      <input id="mDeadline" type="date" aria-label="Deadline">
+      <select id="mStatus"><option>Saved</option><option>Applied</option><option>Interview</option><option>Result</option></select>
+      <input id="mNotes" placeholder="Notes">
+      <button class="primary" type="submit">Save job</button>
+    </form>
+  </section>
+  <section class="summary" id="summary"></section>
+  <section class="toolbar"><input id="search" type="search" placeholder="Search jobs or companies…"><span id="count"></span></section>
+  <main id="board" class="board"></main>
+  <p class="footnote">Your jobs are stored locally in this Chrome profile. No account or server is used.</p>
+  <script src="dashboard.js"></script>
+</body>
+</html>

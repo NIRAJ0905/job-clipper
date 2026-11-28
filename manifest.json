@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Job Clipper",
+  "version": "1.0.0",
+  "description": "Save jobs from job websites and track applications in one board.",
+  "permissions": ["activeTab", "scripting", "storage", "alarms", "notifications"],
+  "host_permissions": [
+    "https://www.linkedin.com/*",
+    "https://*.indeed.com/*",
+    "https://www.naukri.com/*"
+  ],
+  "action": {
+    "default_title": "Job Clipper",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
